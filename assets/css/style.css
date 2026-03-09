@@ -1,0 +1,31 @@
+/*
+=========================================
+MP4 to WebM Converter
+Author: Rodrigo Cardoso Barbosa Miranda
+=========================================
+*/
+
+body{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+background:#f5f7fa;
+}
+
+.progress{
+height:28px;
+}
+
+.progress-bar{
+font-size:15px;
+font-weight:bold;
+}
+
+/* Hidden working video element */
+
+#workVideo{
+display:none;
+width:640px;
+height:360px;
+}
